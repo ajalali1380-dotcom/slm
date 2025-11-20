@@ -5,14 +5,14 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Heart, ShoppingCart, Star } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import type { Product } from '@/lib/types';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { getPlaceholderImage } from '@/lib/placeholder-images';
 
 type ProductCardProps = {
   product: Product;
 };
 
 export function ProductCard({ product }: ProductCardProps) {
-  const placeholderImage = PlaceHolderImages.find(p => p.id === product.images[0]) ?? { imageUrl: "https://picsum.photos/seed/placeholder/400/400", imageHint: 'product image'};
+  const placeholderImage = getPlaceholderImage(product.images[0])!;
 
   const formatPrice = (price: number) => {
     return new Intl.NumberFormat('fa-IR').format(price);

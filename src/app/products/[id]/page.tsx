@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { mockProducts } from '@/lib/data';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { getPlaceholderImage } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 import { Star, ShoppingCart, Heart, Minus, Plus } from 'lucide-react';
@@ -22,7 +22,7 @@ export default async function ProductPage({ params }: { params: { id: string } }
     return new Intl.NumberFormat('fa-IR').format(price);
   };
   
-  const productImages = product.images.map(id => PlaceHolderImages.find(p => p.id === id) ?? { imageUrl: `https://picsum.photos/seed/${id}/800/800`, imageHint: 'product image' });
+  const productImages = product.images.map(id => getPlaceholderImage(id)!).filter(Boolean);
 
   return (
     <div className="container py-8 md:py-12">

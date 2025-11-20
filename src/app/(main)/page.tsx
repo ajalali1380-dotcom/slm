@@ -7,10 +7,10 @@ import { ChevronLeft } from 'lucide-react';
 import { mockProducts, mockCategories } from '@/lib/data';
 import { ProductCard } from '@/components/shared/product-card';
 import CountdownTimer from '@/components/shared/countdown-timer';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { getPlaceholderImage } from '@/lib/placeholder-images';
 
 export default function HomePage() {
-  const heroImage = PlaceHolderImages.find(p => p.id === '15') ?? { imageUrl: "https://picsum.photos/seed/15/1920/1080", imageHint: 'persian market' };
+  const heroImage = getPlaceholderImage('15')!;
   const flashSaleEndDate = new Date();
   flashSaleEndDate.setDate(flashSaleEndDate.getDate() + 3);
 
@@ -78,7 +78,7 @@ export default function HomePage() {
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {mockCategories.map((category) => {
-            const categoryImage = PlaceHolderImages.find(p => p.id === category.image) ?? { imageUrl: "https://picsum.photos/seed/cat/600/400", imageHint: 'category image'};
+            const categoryImage = getPlaceholderImage(category.image)!;
             return (
               <Link href={`/category/${category.id}`} key={category.id}>
                 <Card className="overflow-hidden relative group">
