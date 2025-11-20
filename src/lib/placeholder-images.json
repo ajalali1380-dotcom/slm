@@ -1,3 +1,106 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Saffron threads in a ceramic bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1646997577082-4d3edc18d431?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzYWZmcm9uJTIwdGhyZWFkc3xlbnwwfHx8fDE3NjM1NjYzMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "saffron threads"
+    },
+    {
+      "id": "2",
+      "description": "Close-up of saffron flowers",
+      "imageUrl": "https://images.unsplash.com/photo-1613545623441-5265bda88e94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzYWZmcm9uJTIwZmxvd2VyfGVufDB8fHx8MTc2MzY2MDYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "saffron flower"
+    },
+    {
+      "id": "3",
+      "description": "Packaged saffron product",
+      "imageUrl": "https://images.unsplash.com/photo-1609128017518-1b6a563efc1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzYWZmcm9uJTIwcGFja2FnZXxlbnwwfHx8fDE3NjM2NjA2Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "saffron package"
+    },
+    {
+      "id": "4",
+      "description": "Handcrafted leather shoes on a wooden surface",
+      "imageUrl": "https://images.unsplash.com/photo-1592776063351-ce91e931457c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsZWF0aGVyJTIwc2hvZXN8ZW58MHx8fHwxNzYzNTkwODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather shoes"
+    },
+    {
+      "id": "5",
+      "description": "Detail of the stitching on a leather shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1704949845080-c26d5c12817d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaG9lJTIwc3RpdGNoaW5nfGVufDB8fHx8MTc2MzY2MDYzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe stitching"
+    },
+    {
+      "id": "6",
+      "description": "A person wearing elegant leather shoes",
+      "imageUrl": "https://images.unsplash.com/photo-1659647174714-311ff36d1761?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2VhcmluZyUyMHNob2VzfGVufDB8fHx8MTc2MzY2MDYzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wearing shoes"
+    },
+    {
+      "id": "7",
+      "description": "A folded Termeh silk fabric showing intricate patterns",
+      "imageUrl": "https://images.unsplash.com/photo-1672355908062-69219ae9dcca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzaWFuJTIwZmFicmljfGVufDB8fHx8MTc2MzY2MDYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "persian fabric"
+    },
+    {
+      "id": "8",
+      "description": "Termeh fabric used as a table runner",
+      "imageUrl": "https://images.unsplash.com/photo-1763463608728-6eeb317023d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0YWJsZSUyMHJ1bm5lcnxlbnwwfHx8fDE3NjM2NjA2Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "table runner"
+    },
+    {
+      "id": "9",
+      "description": "Close-up of the silk threads in Termeh fabric",
+      "imageUrl": "https://images.unsplash.com/photo-1619043518800-7f14be467dca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaWxrJTIwdGV4dHVyZXxlbnwwfHx8fDE3NjM2NjA2Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk texture"
+    },
+    {
+      "id": "10",
+      "description": "A bowl full of pistachios",
+      "imageUrl": "https://images.unsplash.com/photo-1623428186429-e76984bf48ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaXN0YWNoaW9zJTIwYm93bHxlbnwwfHx8fDE3NjM2MjY2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pistachios bowl"
+    },
+    {
+      "id": "11",
+      "description": "Pistachio tree with nuts",
+      "imageUrl": "https://images.unsplash.com/photo-1593351283160-7c5b80b421a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwaXN0YWNoaW8lMjB0cmVlfGVufDB8fHx8MTc2MzYyNjYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pistachio tree"
+    },
+    {
+      "id": "12",
+      "description": "Packaged pistachios ready for sale",
+      "imageUrl": "https://images.unsplash.com/photo-1717251752617-fb50618b57a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYWNrYWdlZCUyMHBpc3RhY2hpb3N8ZW58MHx8fHwxNzYzNjYwNjM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "packaged pistachios"
+    },
+    {
+      "id": "13",
+      "description": "Assortment of Persian handicrafts",
+      "imageUrl": "https://images.unsplash.com/photo-1700430743289-244846de9e11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzaWFuJTIwY3JhZnRzfGVufDB8fHx8MTc2MzY2MDYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "persian crafts"
+    },
+    {
+      "id": "14",
+      "description": "Traditional Persian clothing",
+      "imageUrl": "https://images.unsplash.com/photo-1761510791907-32a54c39731e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzaWFuJTIwY2xvdGhpbmd8ZW58MHx8fHwxNzYzNjYwNjM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "persian clothing"
+    },
+    {
+      "id": "15",
+      "description": "Hero banner showing a vibrant Persian market",
+      "imageUrl": "https://images.unsplash.com/photo-1660746717789-e2c0a90fa74b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzaWFuJTIwbWFya2V0fGVufDB8fHx8MTc2MzY2MDYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "persian market"
+    },
+    {
+      "id": "16",
+      "description": "A person's hands holding a traditional Persian tea cup",
+      "imageUrl": "https://images.unsplash.com/photo-1579005162077-541af2cae3e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzaWFuJTIwdGVhfGVufDB8fHx8MTc2MzY2MDYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "persian tea"
+    },
+    {
+      "id": "17",
+      "description": "A beautiful Persian rug with intricate details",
+      "imageUrl": "https://images.unsplash.com/photo-1635800063077-ca924ec7fe58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzaWFuJTIwcnVnfGVufDB8fHx8MTc2MzY2MDYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "persian rug"
+    }
+  ]
 }
