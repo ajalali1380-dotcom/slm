@@ -9,6 +9,7 @@ import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
+import Link from 'next/link';
 
 export default async function ProductPage({ params }: { params: { id: string } }) {
   const product = mockProducts.find(p => p.id === params.id);
@@ -109,9 +110,11 @@ export default async function ProductPage({ params }: { params: { id: string } }
                 <span className="w-8 text-center font-bold">1</span>
                 <Button variant="ghost" size="icon"><Minus className="w-4 h-4" /></Button>
             </div>
-            <Button size="lg" className="flex-1">
-                <ShoppingCart className="ml-2 w-5 h-5" />
-                افزودن به سبد خرید
+            <Button size="lg" className="flex-1" asChild>
+                <Link href="/checkout">
+                    <ShoppingCart className="ml-2 w-5 h-5" />
+                    افزودن به سبد خرید
+                </Link>
             </Button>
             <Button variant="outline" size="icon" className="w-14 h-14" aria-label="Add to wishlist">
                 <Heart className="w-6 h-6" />
