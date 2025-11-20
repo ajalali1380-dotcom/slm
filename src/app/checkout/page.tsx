@@ -19,13 +19,29 @@ export default function CheckoutPage() {
         <CardContent className="space-y-6">
             <div className="space-y-4">
                 <h3 className="font-semibold">اطلاعات ارسال</h3>
-                <div className="space-y-2">
-                    <Label htmlFor="address">آدرس</Label>
-                    <Input id="address" placeholder="خیابان اصلی، کوچه فرعی، پلاک ۱۰" required dir="rtl" />
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                        <Label htmlFor="province">استان</Label>
+                        <Input id="province" placeholder="مثلا: تهران" required dir="rtl" />
+                    </div>
+                    <div className="space-y-2">
+                        <Label htmlFor="city">شهر</Label>
+                        <Input id="city" placeholder="مثلا: تهران" required dir="rtl" />
+                    </div>
                 </div>
                 <div className="space-y-2">
-                    <Label htmlFor="phone">شماره تماس</Label>
-                    <Input id="phone" type="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required dir="ltr" />
+                    <Label htmlFor="address">آدرس کامل</Label>
+                    <Input id="address" placeholder="خیابان اصلی، کوچه فرعی، پلاک ۱۰" required dir="rtl" />
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                        <Label htmlFor="postal-code">کد پستی</Label>
+                        <Input id="postal-code" placeholder="۱۲۳۴۵۶۷۸۹۰" required dir="ltr" />
+                    </div>
+                    <div className="space-y-2">
+                        <Label htmlFor="phone">شماره تماس</Label>
+                        <Input id="phone" type="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required dir="ltr" />
+                    </div>
                 </div>
             </div>
             <Separator />
