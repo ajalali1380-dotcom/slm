@@ -62,9 +62,11 @@ export function ProductCard({ product }: ProductCardProps) {
               )}
             </div>
           </div>
-          <Button className="w-full">
-            <ShoppingCart className="ml-2 h-5 w-5" />
-            افزودن به سبد خرید
+          <Button className="w-full" asChild>
+            <Link href="/checkout">
+              <ShoppingCart className="ml-2 h-5 w-5" />
+              افزودن به سبد خرید
+            </Link>
           </Button>
         </div>
       </CardContent>
