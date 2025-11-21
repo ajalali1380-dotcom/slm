@@ -8,8 +8,20 @@ export const Logo = ({ className }: { className?: string }) => (
     xmlns="http://www.w3.org/2000/svg"
     aria-label="IraniMarket Logo"
   >
+    <path
+      d="M14.04 10.11H25.96L28 34H12L14.04 10.11Z"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M16 14C16 11.7909 17.7909 10 20 10C22.2091 10 24 11.7909 24 14"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+    />
     <text
-      x="45"
+      x="40"
       y="29"
       fontFamily="Belleza, serif"
       fontSize="28"
@@ -17,23 +29,5 @@ export const Logo = ({ className }: { className?: string }) => (
     >
       IraniMarket
     </text>
-    <path
-      d="M20 5C11.7157 5 5 11.7157 5 20C5 28.2843 11.7157 35 20 35C28.2843 35 35 28.2843 35 20C35 11.7157 28.2843 5 20 5ZM20 32C13.3726 32 8 26.6274 8 20C8 13.3726 13.3726 8 20 8C26.6274 8 32 13.3726 32 20C32 26.6274 26.6274 32 20 32Z"
-      fill="hsl(var(--primary))"
-    />
-    <path
-      d="M20 14L20 26"
-      stroke="hsl(var(--primary))"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
-    <path
-      d="M15 19L25 19"
-      stroke="hsl(var(--primary))"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
   </svg>
 );
