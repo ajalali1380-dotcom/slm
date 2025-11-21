@@ -110,7 +110,7 @@ export default async function ProductPage({ params }: { params: { id: string } }
                 <span className="w-8 text-center font-bold">1</span>
                 <Button variant="ghost" size="icon"><Minus className="w-4 h-4" /></Button>
             </div>
-            <Button size="lg" className="flex-1" asChild>
+            <Button size="lg" className="flex-1 h-14 text-lg" asChild>
                 <Link href="/checkout">
                     <ShoppingCart className="ml-2 w-5 h-5" />
                     افزودن به سبد خرید
