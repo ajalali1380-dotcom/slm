@@ -49,8 +49,8 @@ export default async function ProductPage({ params }: { params: { id: string } }
                 ))}
             </CarouselContent>
             <div className="flex justify-center items-center gap-4 mt-4">
-              <CarouselPrevious className="relative -left-0 top-0 translate-y-0" />
               <CarouselNext className="relative -right-0 top-0 translate-y-0" />
+              <CarouselPrevious className="relative -left-0 top-0 translate-y-0" />
             </div>
             </Carousel>
         </div>
@@ -128,7 +128,7 @@ export default async function ProductPage({ params }: { params: { id: string } }
       {/* Tabs */}
       <div className="pt-12">
         <Tabs defaultValue="description" className="w-full">
-            <TabsList>
+            <TabsList className="h-auto flex-wrap">
                 <TabsTrigger value="description">توضیحات تکمیلی</TabsTrigger>
                 <TabsTrigger value="specifications">مشخصات</TabsTrigger>
                 <TabsTrigger value="reviews">نظرات کاربران ({product.reviewCount})</TabsTrigger>
