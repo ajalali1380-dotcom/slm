@@ -48,8 +48,10 @@ export default async function ProductPage({ params }: { params: { id: string } }
                 </CarouselItem>
                 ))}
             </CarouselContent>
-            <CarouselPrevious className="right-4 left-auto" />
-            <CarouselNext className="right-16 left-auto" />
+            <div className="flex justify-center items-center gap-4 mt-4">
+              <CarouselPrevious className="relative -left-0 top-0 translate-y-0" />
+              <CarouselNext className="relative -right-0 top-0 translate-y-0" />
+            </div>
             </Carousel>
         </div>
 
