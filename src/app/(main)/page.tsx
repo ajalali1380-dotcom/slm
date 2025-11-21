@@ -60,8 +60,8 @@ export default function HomePage() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="right-4 left-auto -top-14 md:right-auto md:left-4" />
-            <CarouselNext className="right-16 left-auto -top-14 md:right-auto md:left-16" />
+            <CarouselPrevious className="hidden md:flex right-4 left-auto -top-14 md:right-auto md:left-4" />
+            <CarouselNext className="hidden md:flex right-16 left-auto -top-14 md:right-auto md:left-16" />
           </Carousel>
         </div>
       </section>
