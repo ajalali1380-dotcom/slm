@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 export const Logo = ({ className }: { className?: string }) => (
     <svg
       className={cn("w-auto h-8 text-primary", className)}
-      viewBox="0 0 180 40"
+      viewBox="0 0 40 40"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       aria-label="IraniMarket Logo"
@@ -20,17 +20,5 @@ export const Logo = ({ className }: { className?: string }) => (
         strokeWidth="2"
         strokeLinecap="round"
       />
-      <text
-        x="42"
-        y="29"
-        fontFamily="sans-serif"
-        fontSize="24"
-        fontWeight="bold"
-        fill="currentColor"
-        letterSpacing="0.5"
-      >
-        IraniMarket
-      </text>
     </svg>
   );
-  
