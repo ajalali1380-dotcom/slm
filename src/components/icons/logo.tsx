@@ -8,17 +8,14 @@ export const Logo = ({ className }: { className?: string }) => (
       xmlns="http://www.w3.org/2000/svg"
       aria-label="IraniMarket Logo"
     >
-      <path
-        d="M12 10H28L25.5 34H14.5L12 10Z"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M15 14C15 11.7909 16.7909 10 19 10C21.2091 10 23 11.7909 23 14"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-      />
+        <path d="M20 5L28.6603 10V20L20 25L11.3397 20V10L20 5Z" fill="currentColor" fillOpacity="0.2"/>
+        <path d="M20 15L24.3301 17.5V22.5L20 25L15.6699 22.5V17.5L20 15Z" stroke="currentColor" strokeWidth="1.5"/>
+        <path d="M11.3397 10L20 15L28.6603 10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M11.3397 20V10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M28.6603 20V10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M15.6699 22.5L11.3397 20" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M24.3301 22.5L28.6603 20" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M20 25V35" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M10 35H30" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
     </svg>
   );
