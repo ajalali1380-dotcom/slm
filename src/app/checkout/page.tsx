@@ -8,7 +8,7 @@ import Link from 'next/link';
 
 export default function CheckoutPage() {
   return (
-    <div className="container py-8 md:py-12">
+    <div className="container py-8 md:py-12 px-4 md:px-6">
       <Card className="max-w-2xl mx-auto">
         <CardHeader>
           <CardTitle className="flex items-center gap-2">

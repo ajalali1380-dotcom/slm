@@ -41,7 +41,7 @@ export default function HomePage() {
       </section>
 
       {/* Flash Sale Section */}
-      <section className="container">
+      <section className="container px-4 md:px-6">
         <div className="bg-card p-6 rounded-lg shadow-sm">
           <div className="flex flex-col md:flex-row items-center justify-between mb-6">
             <div className="text-center md:text-right mb-4 md:mb-0">
@@ -60,14 +60,14 @@ export default function HomePage() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="hidden md:flex right-4 left-auto -top-14 md:right-auto md:left-4" />
-            <CarouselNext className="hidden md:flex right-16 left-auto -top-14 md:right-auto md:left-16" />
+            <CarouselPrevious className="hidden" />
+            <CarouselNext className="hidden" />
           </Carousel>
         </div>
       </section>
 
       {/* Featured Categories */}
-      <section className="container">
+      <section className="container px-4 md:px-6">
         <div className="flex items-center justify-between mb-6">
             <h2 className="text-3xl font-headline">دسته‌بندی‌های محبوب</h2>
             <Button variant="ghost" asChild>
@@ -101,7 +101,7 @@ export default function HomePage() {
       </section>
 
       {/* New Arrivals */}
-      <section className="container pb-12">
+      <section className="container px-4 md:px-6 pb-12">
         <div className="flex items-center justify-between mb-6">
             <h2 className="text-3xl font-headline">جدیدترین محصولات</h2>
             <Button variant="ghost" asChild>
