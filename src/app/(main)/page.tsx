@@ -60,8 +60,10 @@ export default function HomePage() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="hidden" />
-            <CarouselNext className="hidden" />
+            <div className="flex justify-center items-center gap-4 mt-4">
+              <CarouselPrevious className="relative -right-0 top-0 translate-y-0" />
+              <CarouselNext className="relative -left-0 top-0 translate-y-0" />
+            </div>
           </Carousel>
         </div>
       </section>
